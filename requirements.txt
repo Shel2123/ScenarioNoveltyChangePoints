@@ -1,0 +1,9 @@
+chroma-hnswlib
+scipy
+tqdm
+diskcache
+matplotlib
+torch
+numpy
+python-dotenv
+openai
